@@ -10,4 +10,13 @@
 
 const product = { name: "Keyboard", price: 12, stock: 5 };
 
-// your code
+//name
+document.querySelector(".name").textContent = `${product.name}`;
+//price
+const price = document.querySelector(".price");
+price.textContent = `${product.price} OMR`;
+//stock
+document.querySelector(".stock").textContent = `${product.stock}`;
+
+
+

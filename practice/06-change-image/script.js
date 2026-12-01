@@ -9,3 +9,12 @@
 // The link says "Read more" and opens MDN.
 
 // your code
+
+
+const img = document.getElementById("photo");
+img.src = "images/mouse.svg";
+img.alt = "Mouse";
+
+const link = document.getElementById("link");
+link.href = "https://developer.mozilla.org";
+link.textContent = "Read more";

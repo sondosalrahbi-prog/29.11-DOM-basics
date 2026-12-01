@@ -10,10 +10,27 @@
 // Second click: Monitor and "3 / 3".
 // Third click: Keyboard and "1 / 3".
 
+
 const images = [
   { src: "images/keyboard.svg", alt: "Keyboard" },
   { src: "images/mouse.svg", alt: "Mouse" },
   { src: "images/monitor.svg", alt: "Monitor" },
 ];
+let index = 0;
 
-// your code
+const img = document.querySelector("#photo")
+const position = document.querySelector("#position")
+const btn = document.querySelector("#next")
+
+
+btn.addEventListener("click", () => {
+  index++;
+  if (index >= images.length) {
+    index = 0;
+  }
+  img.src = images[index].src;
+  img.alt = images[index].alt;
+
+  position.textContent = `${index+1 } / ${images.length}`
+
+})

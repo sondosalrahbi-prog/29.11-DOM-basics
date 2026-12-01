@@ -9,4 +9,29 @@
 // Click: 11 likes, red button "Liked".
 // Click again: 10 likes, button "Like".
 
-// your code
+let likes = 10;
+
+
+const likeBtn = document.getElementById("like-btn");
+const likesSpan = document.getElementById("likes");
+let isLiked = false;
+
+likesSpan.textContent = likes;
+
+likeBtn.addEventListener("click", function() {
+
+    if (isLiked === false) {
+        likes++;
+        likeBtn.classList.add("liked");
+        likeBtn.textContent = "Liked";
+        isLiked = true;
+    } else {
+        likes--;
+        likeBtn.classList.remove("liked");
+        likeBtn.textContent = "Like";
+        isLiked = false;
+    }
+
+    likesSpan.textContent = likes;
+
+});

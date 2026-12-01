@@ -10,3 +10,10 @@
 // The paragraph shows "Everything is cheaper this week".
 
 // your code
+
+
+const title = document.getElementById("title");
+const subtitle = document.getElementById("subtitle");
+
+title.textContent = "Summer Sale";
+subtitle.textContent = "Everything is cheaper this week";

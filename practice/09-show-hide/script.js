@@ -10,3 +10,16 @@
 // Click again: back to the start.
 
 // your code
+const btn = document.querySelector("#answer-btn");
+const answer = document.querySelector("#answer");
+
+btn.addEventListener("click", () => {
+    answer.classList.toggle("hidden")
+    if (answer.classList.contains("hidden")) { 
+        btn.textContent = "Show answer";
+    }else{
+        btn.textContent = "Hide answer";
+
+    }
+   
+})

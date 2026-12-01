@@ -9,3 +9,15 @@
 // The other buttons work the same way.
 
 // your code
+const btns = document.querySelectorAll(".color-btn");
+const box = document.getElementById("box")
+const label = document.querySelector("#label")
+
+btns.forEach(btn => 
+    btn.addEventListener("click", () => {
+        box.style.backgroundColor = btn.textContent;
+        label.textContent = `Color: ${btn.textContent}`
+    
+
+
+}))

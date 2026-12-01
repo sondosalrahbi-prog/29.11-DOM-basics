@@ -10,3 +10,34 @@
 // "Reset" shows 0, and "-" keeps it at 0.
 
 // your code
+
+let counter = 0
+
+// const btn = document.querySelectorAll("#button");
+const count = document.querySelector("#count");
+const minus = document.querySelector("#minus");
+const plus = document.querySelector("#plus");
+const reset = document.querySelector("#reset");
+
+minus.addEventListener("click", () => {
+    if (counter == 0) {
+        count.textContent = counter
+    }
+    else {
+        --counter
+        count.textContent = counter
+    }
+
+
+})
+
+plus.addEventListener("click", () => {
+    ++counter
+    count.textContent = counter
+
+})
+reset.addEventListener("click", () => {
+    counter = 0
+    count.textContent = 0
+
+})
